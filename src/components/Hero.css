@@ -1,0 +1,51 @@
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem;
+    flex-wrap: wrap;
+}
+.left {
+  flex: 1;
+  max-width: 500px;
+}
+
+.left h1 {
+  font-size: 3rem;
+  font-weight: 900;
+}
+.left p {
+  margin: 1rem 0;
+  color: var(--gray);
+}
+.buttons {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 1rem;
+}
+
+.btn-2{
+    padding: 0.8rem 1.5rem;
+    border: 1px solid gray;
+    background: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+.shop-icon{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.right{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+.right img{
+    max-width: 100%;
+    height: auto;
+}
+
+
+
+
